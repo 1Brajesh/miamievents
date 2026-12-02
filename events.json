@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-01T07:57:22-05:00",
+ "updated": "2026-12-02T07:57:42-05:00",
  "events": [
-  {
-   "id": 1878,
-   "name": "English Conversation Circle",
-   "url": "https://mdpls.org/event/15664262",
-   "start": "2026-12-01T10:00:00-05:00",
-   "end": "2026-12-01T12:30:00-05:00",
-   "end_effective": "2026-12-01T12:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-01",
-   "time": "10:00 AM–12:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-01T10:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Main Library",
-   "neighborhood": "Downtown Miami",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "language",
-   "notes": "Miami-Dade Public Library; adults 19+, all levels; native English speakers help learners (Country Walk Branch also has one Dec 1 11 AM–noon)",
-   "is_new": true,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-01T07:57:02-05:00"
-  },
-  {
-   "id": 1879,
-   "name": "Tuesday Improv Comedy Show",
-   "url": "https://www.villaintheater.com/all-shows/tues120126",
-   "start": "2026-12-01T20:30:00-05:00",
-   "end": "2026-12-01T22:00:00-05:00",
-   "end_effective": "2026-12-01T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-01",
-   "time": "8:30–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-01T20:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Villain Theater",
-   "neighborhood": "Little Haiti",
-   "address": "5865 NE 2nd Ave, Miami, FL 33137",
-   "cost": "Free registration (grad shows $10 at door)",
-   "free": true,
-   "category": "creative",
-   "notes": "All Women Open Mic (non-men) follows at 10 PM same night",
-   "is_new": true,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-01T07:57:02-05:00"
-  },
   {
    "id": 1896,
    "name": "Art Basel Miami Beach",
@@ -72,9 +22,9 @@
    "free": false,
    "category": "creative",
    "notes": "MBCC lists Dec 2–6; public opening Fri Dec 4 (vernissage Dec 3). Free Conversations program Dec 2–5 (seat booking on artbasel.com). Weekend ticket $170; reduced $68 (per Art Basel).",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-11-30T08:06:58-05:00"
+   "last_verified": "2026-12-02T07:57:37-05:00"
   },
   {
    "id": 1897,
@@ -97,9 +47,9 @@
    "free": false,
    "category": "creative",
    "notes": "MBCC lists Dec 2–6; student/senior $43 + tax; Art Basel + Design Miami combo $132",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-11-30T08:06:58-05:00"
+   "last_verified": "2026-12-02T07:57:37-05:00"
   },
   {
    "id": 1880,
@@ -122,9 +72,9 @@
    "free": true,
    "category": "talks",
    "notes": "AI/app-security challenge event with gift-card prizes; bring laptop. Meetup read-only.",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-11-30T08:06:58-05:00"
+   "last_verified": "2026-12-02T07:57:37-05:00"
   },
   {
    "id": 1881,
@@ -147,9 +97,9 @@
    "free": true,
    "category": "dance",
    "notes": "Weekly Wednesday live salsa; listing from Bailar aggregator (exact band start not published; venue open until 3 AM)",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-11-30T08:06:58-05:00"
+   "last_verified": "2026-12-02T07:57:37-05:00"
   },
   {
    "id": 396,
@@ -197,7 +147,7 @@
    "free": true,
    "category": "networking",
    "notes": "Speed Networkers (~10 mi); ticket does not include a meal",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -222,7 +172,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Thursdays 6:30–7:30 PM; networking from 6:15 PM",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -272,7 +222,7 @@
    "free": true,
    "category": "books",
    "notes": "Author talk; seating not guaranteed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -297,7 +247,7 @@
    "free": false,
    "category": "creative",
    "notes": "Stand-up; 21+ per venue, 2-drink minimum; general admission first-come",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -322,7 +272,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Miami-Dade County guided 1–1.5 mile walk; listing on Caledia aggregator (start verified on page 8:30 AM ET; end per search summary)",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:08:01-05:00"
   },
@@ -372,7 +322,7 @@
    "free": false,
    "category": "creative",
    "notes": "Two shows: 7:30 PM and 10:00 PM; 21+ per venue, 2-drink minimum",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -397,7 +347,7 @@
    "free": false,
    "category": "creative",
    "notes": "Improv comedy",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -422,7 +372,7 @@
    "free": false,
    "category": "talks",
    "notes": "GDG Miami; cost not confirmed. Meetup read-only.",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -447,7 +397,7 @@
    "free": false,
    "category": "talks",
    "notes": "Survivor-centered communication workshop (adult); listing on StayHappening; Posh page is the ticket source",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -472,7 +422,7 @@
    "free": false,
    "category": "creative",
    "notes": "Two shows: 7:00 PM and 9:45 PM; 21+ per venue, 2-drink minimum",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -497,7 +447,7 @@
    "free": false,
    "category": "creative",
    "notes": "Prior Saturday shows were $26.27",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -522,7 +472,7 @@
    "free": false,
    "category": "creative",
    "notes": "Improv comedy",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -547,7 +497,7 @@
    "free": true,
    "category": "community",
    "notes": "City of Miami Beach",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -572,7 +522,7 @@
    "free": false,
    "category": "community",
    "notes": "30th Annual Community Chanukah Family Festival; rides, crafts, show, menorah lighting; listed on mbjcc.org/events as 'Chanukah Festival'",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -597,7 +547,7 @@
    "free": true,
    "category": "community",
    "notes": "Kirtan ~12:15 PM, sound bath, artist talk, Ayurvedic lunch per Sacred Vedic Arts",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -647,7 +597,7 @@
    "free": true,
    "category": "community",
    "notes": "With Miami Jewish Film Festival",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -797,7 +747,7 @@
    "free": true,
    "category": "social",
    "notes": "Check-in 6:30, walk 7:00 PM; year-end walk, group returns in January",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
@@ -847,7 +797,7 @@
    "free": true,
    "category": "creative",
    "notes": "Third Thursday; free trolleys; Wolfsonian–FIU free guided tour 6:15 PM (1001 Washington Ave). Official calendar: events.miamibeachfl.gov/arts-and-culture/culture-crawl-events/",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-11-30T08:06:58-05:00"
   },
