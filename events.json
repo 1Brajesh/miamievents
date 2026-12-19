@@ -1,81 +1,6 @@
 {
- "updated": "2026-12-18T08:02:55-05:00",
+ "updated": "2026-12-19T08:02:08-05:00",
  "events": [
-  {
-   "id": 2327,
-   "name": "FREE Coworking Day at Oasis",
-   "url": "https://www.eventbrite.com/e/free-coworking-day-at-oasis-tickets-1994902651532",
-   "start": "2026-12-18T09:00:00-05:00",
-   "end": "2026-12-18T17:00:00-05:00",
-   "end_effective": "2026-12-18T17:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "9:00 AM–5:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T09:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Oasis at Miami Gardens",
-   "neighborhood": "Miami Gardens, FL",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "accountability",
-   "notes": "keyword=AI; 11.6 mi",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2328,
-   "name": "Drop-in Game Time: Chess and More!",
-   "url": "https://mdpls.org/event/16383579",
-   "start": "2026-12-18T09:30:00-05:00",
-   "end": "2026-12-18T18:00:00-05:00",
-   "end_effective": "2026-12-18T18:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "9:30 AM–6:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T09:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "West Kendall Regional",
-   "neighborhood": "West Kendall",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "chess",
-   "notes": "Miami-Dade Public Library event; listed time: 9:30am - 6:00pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2329,
-   "name": "English Conversation Circle",
-   "url": "https://mdpls.org/event/17589169",
-   "start": "2026-12-18T10:00:00-05:00",
-   "end": "2026-12-18T11:00:00-05:00",
-   "end_effective": "2026-12-18T11:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "10:00–11:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T10:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Coral Reef Branch",
-   "neighborhood": "Coral Reef",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "language",
-   "notes": "Miami-Dade Public Library event; listed time: 10:00am - 11:00am",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
   {
    "id": 2505,
    "name": "Miami Art,Culture & Community Festival",
@@ -84,10 +9,10 @@
    "end": "2026-12-20T19:00:00-05:00",
    "end_effective": null,
    "end_known": false,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "time": "Dec 18–20 (hours not listed)",
    "multiday": true,
-   "sort_start": "2026-12-18T00:00:00-05:00",
+   "sort_start": "2026-12-19T00:00:00-05:00",
    "day_end": null,
    "dates": "Dec 18–20",
    "venue": "Jungle Plaza",
@@ -96,1010 +21,10 @@
    "cost": "Free (RSVP)",
    "free": true,
    "category": "community",
-   "notes": "Multi-day; Eventbrite lists Fri Dec 18–Sun Dec 20 • 10 AM–7 PM (daily hours not broken out)",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2555,
-   "name": "Tasting at Ten - Miami",
-   "url": "https://www.eventbrite.com/e/tasting-at-ten-miami-tickets-1979225695334",
-   "start": "2026-12-18T10:00:00-05:00",
-   "end": "2026-12-18T11:00:00-05:00",
-   "end_effective": "2026-12-18T11:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "10:00–11:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T10:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Counter Culture Coffee",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "free coffee tasting",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2694,
-   "name": "Free Morning Yoga • Gentle Flow • Back Pain Relief • Miami Beach Fri 10AM",
-   "url": "https://www.eventbrite.com/e/free-morning-yoga-gentle-flow-back-pain-relief-miami-beach-fri-10am-tickets-2004821594357",
-   "start": "2026-12-18T10:00:00-05:00",
-   "end": "2026-12-18T11:00:00-05:00",
-   "end_effective": "2026-12-18T11:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "10:00–11:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T10:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "North Beach Oceanside Park",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "outdoor",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2695,
-   "name": "Tai Chi (Fridays)",
-   "url": "https://www.eventbrite.com/e/tai-chi-fridays-tickets-2004022851295",
-   "start": "2026-12-18T10:00:00-05:00",
-   "end": "2026-12-18T11:00:00-05:00",
-   "end_effective": "2026-12-18T11:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "10:00–11:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T10:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Miami Beach Botanical Garden",
-   "neighborhood": "South Beach",
-   "address": null,
-   "cost": "$21.05",
-   "free": false,
-   "category": "outdoor",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2330,
-   "name": "Sunshine State Book Club - Class Clown by Dave Barry",
-   "url": "https://mdpls.org/event/17370017",
-   "start": "2026-12-18T11:00:00-05:00",
-   "end": "2026-12-18T12:30:00-05:00",
-   "end_effective": "2026-12-18T12:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "11:00 AM–12:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T11:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Naranja Branch",
-   "neighborhood": "Naranja",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "books",
-   "notes": "Miami-Dade Public Library event; listed time: 11:00am - 12:30pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2506,
-   "name": "Glow & Gift Market -  at Flora Miami!",
-   "url": "https://www.eventbrite.com/e/glow-gift-market-at-flora-miami-tickets-2005943426788",
-   "start": "2026-12-18T11:00:00-05:00",
-   "end": "2026-12-18T16:00:00-05:00",
-   "end_effective": "2026-12-18T16:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "11:00 AM–4:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T11:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Flora",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "community",
-   "notes": "Muse Aura Bazaar at Flora",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2331,
-   "name": "Drop-in Game Time: Chess and More!",
-   "url": "https://mdpls.org/event/18007135",
-   "start": "2026-12-18T16:00:00-05:00",
-   "end": "2026-12-18T17:00:00-05:00",
-   "end_effective": "2026-12-18T17:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "4:00–5:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T16:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "West Flagler Branch",
-   "neighborhood": "West Flagler",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "chess",
-   "notes": "Miami-Dade Public Library event; listed time: 4:00pm - 5:00pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2503,
-   "name": "NEW DATE! Vizcaya Village Night Market: Cookies, Gifts & Cheer",
-   "url": "https://www.eventbrite.com/e/new-date-vizcaya-village-night-market-cookies-gifts-cheer-tickets-2006835011542",
-   "start": "2026-12-18T17:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "5:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T17:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Vizcaya Village Farmers Market",
-   "neighborhood": "Coconut Grove",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "community",
-   "notes": "Dec 17 recheck: original Eventbrite listing (tickets-2003920763949) returns 404; organizer relisted it as 'NEW DATE!' for Friday, December 18, 5-9 PM, free with RSVP",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2584,
-   "name": "Miami Worldcenter \"Night Market\" - Fridays at 5:00pm",
-   "url": "https://www.eventbrite.com/e/miami-worldcenter-night-market-fridays-at-500pm-tickets-1997910033693",
-   "start": "2026-12-18T17:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "5:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T17:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "850 NE 2nd Ave",
-   "neighborhood": "Downtown Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "community",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2696,
-   "name": "Happy Hour $5 Chocolate Factory Tour & Tasting",
-   "url": "https://www.eventbrite.com/e/happy-hour-5-chocolate-factory-tour-tasting-tickets-2005708821076",
-   "start": "2026-12-18T17:00:00-05:00",
-   "end": "2026-12-18T18:00:00-05:00",
-   "end_effective": "2026-12-18T18:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "5:00–6:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T17:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "1920 SW 8th St",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$5.35",
-   "free": false,
-   "category": "social",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2697,
-   "name": "Free Vinyasa Yoga • Meditation • Relaxation • Miami Beach Friday 5:30PM",
-   "url": "https://www.eventbrite.com/e/free-vinyasa-yoga-meditation-relaxation-miami-beach-friday-530pm-tickets-2004865979113",
-   "start": "2026-12-18T17:30:00-05:00",
-   "end": "2026-12-18T18:30:00-05:00",
-   "end_effective": "2026-12-18T18:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "5:30–6:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T17:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "72nd Street Lifeguard Tower",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "outdoor",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2333,
-   "name": "AI TECH Startup Pitch & Investor Networking I Miami",
-   "url": "https://www.eventbrite.com/e/ai-tech-startup-pitch-investor-networking-i-miami-tickets-2004866790540",
-   "start": "2026-12-18T18:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Candela Bar Brickell",
-   "neighborhood": "Miami, FL",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "networking",
-   "notes": "keyword=language exchange; 4.4 mi",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2334,
-   "name": "Investor Connect: Pitch & Networking — Miami",
-   "url": "https://www.eventbrite.com/e/investor-connect-pitch-networking-miami-tickets-2004860019287",
-   "start": "2026-12-18T18:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Candela Bar Brickell",
-   "neighborhood": "Miami, FL",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "networking",
-   "notes": "keyword=language exchange; 4.4 mi",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2557,
-   "name": "THE MINDFUL MIXER CREATOR EDITION",
-   "url": "https://www.eventbrite.com/e/the-mindful-mixer-creator-edition-tickets-2004672179453",
-   "start": "2026-12-18T18:00:00-05:00",
-   "end": "2026-12-18T23:00:00-05:00",
-   "end_effective": "2026-12-18T23:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:00–11:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Arlo Wynwood",
-   "neighborhood": "Wynwood",
-   "address": null,
-   "cost": "Free–$49.87",
-   "free": true,
-   "category": "networking",
-   "notes": "Social Hour Collective mixer series",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2583,
-   "name": "Games & Gifts: A Holiday Game Night",
-   "url": "https://www.eventbrite.com/e/we-met-at-a-gift-exchange-tickets-2005796402033",
-   "start": "2026-12-18T18:00:00-05:00",
-   "end": "2026-12-18T20:00:00-05:00",
-   "end_effective": "2026-12-18T20:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:00–8:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Vizcaya Village",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Dec 18 recheck: Eventbrite page visibly shows 'Sales ended' (salesStatus sales_ended, availability SoldOut); still Fri Dec 18 6-8 PM",
+   "notes": "Multi-day; Eventbrite lists Fri Dec 18–Sun Dec 20 • 10 AM–7 PM (daily hours not broken out); Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
    "maybe_sold_out": true,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2654,
-   "name": "Body of Work: Journal Release & Panel Discussion",
-   "url": "https://www.eventbrite.com/e/body-of-work-journal-release-panel-discussion-tickets-2006527897957",
-   "start": "2026-12-18T18:00:00-05:00",
-   "end": "2026-12-18T20:00:00-05:00",
-   "end_effective": "2026-12-18T20:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:00–8:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Museum of Contemporary Art, North Miami",
-   "neighborhood": "North Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "talks",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2631,
-   "name": "FRIDAY NIGHT KIRTAN",
-   "url": "https://www.eventbrite.com/e/friday-night-kirtan-tickets-1979808162509",
-   "start": "2026-12-18T18:30:00-05:00",
-   "end": "2026-12-18T21:30:00-05:00",
-   "end_effective": "2026-12-18T21:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:30–9:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Sacred Vedic Arts | Museum & Cultural Center",
-   "neighborhood": "Buena Vista",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "community",
-   "notes": "Sacred Vedic Arts weekly kirtan; next available session Dec 18 6:30 PM; agenda kirtan 6:30–8:30 PM, dinner 8:30–9:30 PM",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2698,
-   "name": "Music Bingo @ Batch Gastropub Miami |Awesome Sing-along Fun!",
-   "url": "https://www.eventbrite.com/e/music-bingo-batch-gastropub-miami-awesome-sing-along-fun-tickets-881176270947",
-   "start": "2026-12-18T18:30:00-05:00",
-   "end": "2026-12-18T20:30:00-05:00",
-   "end_effective": "2026-12-18T20:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "6:30–8:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T18:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Batch Gastropub: Miami",
-   "neighborhood": "Brickell",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2336,
-   "name": "Speed Dating Beyond Small Talk | Miami (Miami Beach) Speed Dating | Tantra Speed Date®",
-   "url": "https://www.eventbrite.com/e/speed-dating-beyond-small-talk-miami-miami-beach-speed-dating-tantra-speed-date-tickets-2003074383402",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Synergy Yoga Center",
-   "neighborhood": "Miami Beach, FL",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "singles",
-   "notes": "keyword=language exchange; 1.1 mi",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2556,
-   "name": "Master Salsa and Bachata at MDC",
-   "url": "https://www.eventbrite.com/e/master-salsa-and-bachata-at-mdc-tickets-1996304995982",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Miami Dance Center",
-   "neighborhood": "North Miami Beach",
-   "address": null,
-   "cost": "$24.80–$70.48",
-   "free": false,
-   "category": "dance",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2558,
-   "name": "Juntos for the Holidays | ALPFA Miami Holiday Mixer",
-   "url": "https://www.eventbrite.com/e/juntos-for-the-holidays-alpfa-miami-holiday-mixer-tickets-2004734503867",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T23:00:00-05:00",
-   "end_effective": "2026-12-18T23:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–11:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Joia Beach",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$51.45–$102.90",
-   "free": false,
-   "category": "networking",
-   "notes": "ALPFA Miami holiday networking mixer",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2585,
-   "name": "Poetry & Live Music, THE KEEPERS OF THE OLD STORIES",
-   "url": "https://www.eventbrite.com/e/poetry-live-music-the-keepers-of-the-old-stories-tickets-2006465832317",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Eos Garden Mediterranean Kitchen",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "books",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2600,
-   "name": "Foodies + New Friends: Miami (Friday Edition)",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-miami-friday-edition-tickets-1991163539748",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Restaurant of the Week",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$24.80",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2601,
-   "name": "Foodies + New Friends: Miami Lakes | Giving Back Edition",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-miami-lakes-giving-back-edition-tickets-1987205121011",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Restaurant of the Week",
-   "neighborhood": "Miami Lakes",
-   "address": null,
-   "cost": "$28.23",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2602,
-   "name": "Foodies + New Friends: Miami | November Birthdays",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-miami-november-birthdays-tickets-2003668643851",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Garden House",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2603,
-   "name": "Gather for Good: Miami Film + Music Mixer | Benefit for Wheels of Success",
-   "url": "https://www.eventbrite.com/e/gather-for-good-miami-film-music-mixer-benefit-for-wheels-of-success-tickets-2006009145354",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Grails Miami - Restaurant & Sports Bar",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$24.80",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2604,
-   "name": "Gather for Good: Miami | Monthly Benefit for Wheels of Success",
-   "url": "https://www.eventbrite.com/e/gather-for-good-miami-monthly-benefit-for-wheels-of-success-tickets-2004198429454",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "end_effective": "2026-12-18T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Grails Miami - Restaurant & Sports Bar",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$24.80",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2605,
-   "name": "Miami Social Club | Foodies + New Friends",
-   "url": "https://www.eventbrite.com/e/miami-social-club-foodies-new-friends-tickets-1991812728489",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Restaurant of the Month",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$13.39",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 1350,
-   "name": "The Moth GrandSLAM",
-   "url": "https://www.eventbrite.com/e/the-moth-grandslam-tickets-2002952855910",
-   "start": "2026-12-18T19:30:00-05:00",
-   "end": "2026-12-18T21:30:00-05:00",
-   "end_effective": "2026-12-18T21:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:30–9:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "The Black Archives Historic Lyric Theater Cultural Arts Complex",
-   "neighborhood": "Overtown",
-   "address": "819 NW 2nd Avenue, Miami, FL 33136, Miami",
-   "cost": "$37.05",
-   "free": false,
-   "category": "creative",
-   "notes": "Dec 14 recheck: Eventbrite visible Sold out",
-   "is_new": false,
-   "maybe_sold_out": true,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 1427,
-   "name": "Sounds of the Season, Presented by the City of Miami Beach",
-   "url": "https://www.nws.edu/tickets/concerts-and-events/2026-27-season/sounds-of-the-season-cmb/",
-   "start": "2026-12-18T19:30:00-05:00",
-   "end": null,
-   "end_effective": null,
-   "end_known": false,
-   "date": "2026-12-18",
-   "time": "7:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "New World Center",
-   "neighborhood": "South Beach",
-   "address": "500 17th St, Miami Beach, FL 33139",
-   "cost": "Free for Miami Beach residents (per NWS): tickets at NWS Box Office from Nov 2, limit 4 per household, proof of Miami Beach residency required",
-   "free": true,
-   "category": "creative",
-   "notes": "Dec 14 recheck: NWS page shows THIS EVENT IS SOLD OUT",
-   "is_new": false,
-   "maybe_sold_out": true,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2430,
-   "name": "Mark Viera",
-   "url": "https://www.miamiimprov.com/shows/390045",
-   "start": "2026-12-18T19:30:00-05:00",
-   "end": null,
-   "end_effective": null,
-   "end_known": false,
-   "date": "2026-12-18",
-   "time": "7:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Miami Improv Comedy Club",
-   "neighborhood": "Doral",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "creative",
-   "notes": "Listed start time; doors may be earlier.",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2660,
-   "name": "MIAMI IMPROV: FREE Tickets Weekend Shows",
-   "url": "https://www.eventbrite.com/e/miami-improv-free-tickets-weekend-shows-tickets-2006742452696",
-   "start": "2026-12-18T19:30:00-05:00",
-   "end": "2026-12-18T21:30:00-05:00",
-   "end_effective": "2026-12-18T21:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "7:30–9:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T19:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Miami Improv Comedy Club and Dinner Theater",
-   "neighborhood": "Doral",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "creative",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2337,
-   "name": "Sillies on South Beach Comedy Show",
-   "url": "https://www.meetup.com/south-florida-comedy-group/events/317623316/",
-   "start": "2026-12-18T20:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "end_effective": "2026-12-18T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "8:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T20:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "South Beach Brewing Company",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "creative",
-   "notes": "group=south-florida-comedy-group",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2568,
-   "name": "Doll LinkUp Drag Show",
-   "url": "https://www.villaintheater.com/all-shows/dlu121826",
-   "start": "2026-12-18T20:30:00-05:00",
-   "end": "2026-12-18T23:30:00-05:00",
-   "end_effective": "2026-12-18T23:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "8:30–11:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T20:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Villain Theater",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "creative",
-   "notes": "Villain Theater",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2238,
-   "name": "Friday Night Live - Improv Comedy Miami Show",
-   "url": "https://www.livenation.com/event/rZ7HnEZ1AfGE4V/friday-night-live-improv-comedy-miami-show",
-   "start": "2026-12-18T21:00:00-05:00",
-   "end": null,
-   "end_effective": null,
-   "end_known": false,
-   "date": "2026-12-18",
-   "time": "9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Just The Funny",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "creative",
-   "notes": "Just The Funny Friday Night Live improv. Time from Live Nation listing.",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2338,
-   "name": "The Salsa Room - Salsa Social",
-   "url": "https://www.eventbrite.com/e/the-salsa-room-salsa-social-tickets-2003790613666",
-   "start": "2026-12-18T21:00:00-05:00",
-   "end": "2026-12-19T01:00:00-05:00",
-   "end_effective": "2026-12-19T01:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "9:00 PM–1:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "1340 SW 8th St",
-   "neighborhood": "Miami, FL",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "dance",
-   "notes": "keyword=latin dance; 5.7 mi",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2507,
-   "name": "Copy of Copy of Copy of Thank You Miami's Friday Comedy Night",
-   "url": "https://www.eventbrite.com/e/copy-of-copy-of-copy-of-thank-you-miamis-friday-comedy-night-tickets-2006099328093",
-   "start": "2026-12-18T21:00:00-05:00",
-   "end": "2026-12-19T00:00:00-05:00",
-   "end_effective": "2026-12-19T00:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "9:00 PM–12:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Thank You Miami Cocina & Beer House",
-   "neighborhood": "Little Havana",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "creative",
-   "notes": "Show starts 9:00 PM; open mic 11:00 PM; 2 drink minimum",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2532,
-   "name": "The Bachata Overdose Social‼️FRIDAY DECEMBER 18💃INTERNATIONAL GUEST💯2 ROOMS💃",
-   "url": "https://www.meetup.com/bachata-classes-and-socials-in-miami/events/313072045/",
-   "start": "2026-12-18T21:00:00-05:00",
-   "end": "2026-12-19T02:00:00-05:00",
-   "end_effective": "2026-12-19T02:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "9:00 PM–2:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "VK Dance ARENA",
-   "neighborhood": "Hallandale",
-   "address": null,
-   "cost": "Free (no fee listed)",
-   "free": true,
-   "category": "dance",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2339,
-   "name": "Sillies on South Beach Late Night Comedy Show",
-   "url": "https://www.meetup.com/south-florida-comedy-group/events/317624494/",
-   "start": "2026-12-18T22:00:00-05:00",
-   "end": "2026-12-18T23:30:00-05:00",
-   "end_effective": "2026-12-18T23:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "10:00–11:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T22:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "South Beach Brewing Company",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "creative",
-   "notes": "group=south-florida-comedy-group",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2446,
-   "name": "Mark Viera",
-   "url": "https://www.miamiimprov.com/shows/390048",
-   "start": "2026-12-18T22:00:00-05:00",
-   "end": null,
-   "end_effective": null,
-   "end_known": false,
-   "date": "2026-12-18",
-   "time": "10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-18T22:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Miami Improv Comedy Club",
-   "neighborhood": "Doral",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "creative",
-   "notes": "Listed start time; doors may be earlier.",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
-  },
-  {
-   "id": 2606,
-   "name": "Table 25: Doral | Foodies + New Friends",
-   "url": "https://www.eventbrite.com/e/table-25-doral-foodies-new-friends-tickets-1984919662142",
-   "start": "2026-12-18T22:00:00-05:00",
-   "end": "2026-12-19T01:00:00-05:00",
-   "end_effective": "2026-12-19T01:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-18",
-   "time": "10:00 PM–1:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-18T22:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Restaurant of the Week",
-   "neighborhood": "Doral",
-   "address": null,
-   "cost": "$55.20",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:32-05:00"
+   "last_verified": "2026-12-19T08:01:28-05:00"
   },
   {
    "id": 2237,
@@ -1146,10 +71,10 @@
    "cost": "See event page",
    "free": false,
    "category": "toastmasters",
-   "notes": null,
+   "notes": "Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:17-05:00"
   },
   {
    "id": 2431,
@@ -1171,10 +96,10 @@
    "cost": "Free",
    "free": true,
    "category": "volunteering",
-   "notes": "Sort, pack & distribute groceries to families in need; volunteers asked to wear a plain white top",
+   "notes": "Sort, pack & distribute groceries to families in need; volunteers asked to wear a plain white top; Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:28-05:00"
   },
   {
    "id": 2474,
@@ -1199,7 +124,7 @@
    "notes": "group=the-board-walks-pinecrest-miami",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2569,
@@ -1224,7 +149,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2570,
@@ -1249,7 +174,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2632,
@@ -1274,7 +199,7 @@
    "notes": "Community market in Brickell (per The Underline events listing)",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2699,
@@ -1299,7 +224,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2700,
@@ -1324,7 +249,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2701,
@@ -1349,7 +274,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2702,
@@ -1374,7 +299,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2340,
@@ -1399,7 +324,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 9:30am - 6:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2634,
@@ -1424,7 +349,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2341,
@@ -1449,7 +374,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 10:00am - 12:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2432,
@@ -1474,7 +399,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2475,
@@ -1499,7 +424,7 @@
    "notes": "keyword=class; 1.3 mi",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2342,
@@ -1524,7 +449,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 11:00am - 12:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2343,
@@ -1549,7 +474,7 @@
    "notes": "Dec 14 recheck: Eventbrite sales ended",
    "is_new": false,
    "maybe_sold_out": true,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2533,
@@ -1574,7 +499,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2635,
@@ -1599,7 +524,7 @@
    "notes": "Meet 6 romance authors, book signings, holiday market",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2636,
@@ -1624,7 +549,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2703,
@@ -1646,10 +571,10 @@
    "cost": "$24.80",
    "free": false,
    "category": "creative",
-   "notes": "Added Dec 15 light discovery; verified on event page",
+   "notes": "Added Dec 15 light discovery; verified on event page; Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:28-05:00"
   },
   {
    "id": 2704,
@@ -1674,7 +599,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2705,
@@ -1699,7 +624,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2476,
@@ -1724,7 +649,7 @@
    "notes": "keyword=talk; 1.3 mi",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2344,
@@ -1749,7 +674,7 @@
    "notes": "keyword=stand-up; 4.4 mi",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2346,
@@ -1774,7 +699,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 1:00pm - 3:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2560,
@@ -1799,7 +724,7 @@
    "notes": "Meetup fee $15, not required; precedes Japanese Language Exchange at 2 PM same venue",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2571,
@@ -1824,7 +749,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2581,
@@ -1849,7 +774,7 @@
    "notes": "Miami-Dade Public Library event",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2706,
@@ -1874,7 +799,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2731,
@@ -1897,9 +822,9 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-17T08:23:15-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2226,
@@ -1949,7 +874,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 2:00pm - 3:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2348,
@@ -1974,7 +899,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 2:00pm - 5:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2349,
@@ -1999,7 +924,7 @@
    "notes": "group=miami-japanese-language-meetup",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2350,
@@ -2024,7 +949,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 2:30pm - 4:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2351,
@@ -2049,7 +974,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 3:00pm - 4:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2572,
@@ -2074,7 +999,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2352,
@@ -2099,7 +1024,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 4:00pm - 5:30pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2573,
@@ -2124,7 +1049,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2353,
@@ -2149,7 +1074,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 4:30pm - 5:30pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2332,
@@ -2171,10 +1096,10 @@
    "cost": "See event page",
    "free": false,
    "category": "outdoor",
-   "notes": "keyword=photography walk; 4.4 mi; Dec 18 recheck: Eventbrite listing moved from Fri Dec 18 to Sat Dec 19, 5 PM (listing end 7 PM; description agenda: movie 6-8:30 PM). On-sale.",
+   "notes": "keyword=photography walk; 4.4 mi; Dec 18 recheck: Eventbrite listing moved from Fri Dec 18 to Sat Dec 19, 5 PM (listing end 7 PM; description agenda: movie 6-8:30 PM). On-sale.; Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-18T08:02:31-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:28-05:00"
   },
   {
    "id": 2354,
@@ -2221,10 +1146,10 @@
    "cost": "$39.59–$43.07",
    "free": false,
    "category": "singles",
-   "notes": "speed dating, ages 29–42; MyCheekyDate",
+   "notes": "speed dating, ages 29–42; MyCheekyDate; Dec 19 recheck: saved Eventbrite URL returns 404; alt listing 2004867822627 confirms Sat Dec 19 5-7 PM, WATER LION, and shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:28-05:00"
   },
   {
    "id": 2559,
@@ -2249,7 +1174,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2707,
@@ -2299,7 +1224,7 @@
    "notes": "City of Miami Beach events calendar",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2637,
@@ -2321,10 +1246,10 @@
    "cost": "$138.98",
    "free": false,
    "category": "social",
-   "notes": null,
+   "notes": "Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:17-05:00"
   },
   {
    "id": 2708,
@@ -2343,13 +1268,13 @@
    "venue": "The Triangle",
    "neighborhood": "Little River",
    "address": null,
-   "cost": "$35.24–$40.75",
+   "cost": "$32.93–$38.08",
    "free": false,
    "category": "social",
-   "notes": "Added Dec 15 light discovery; verified on event page",
+   "notes": "Added Dec 15 light discovery; verified on event page; Dec 19 recheck: Eventbrite shows 'Sales ended' (salesStatus sales_ended)",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-19T08:01:28-05:00"
   },
   {
    "id": 2433,
@@ -2374,7 +1299,7 @@
    "notes": "Listed start time; doors may be earlier.",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2607,
@@ -2399,7 +1324,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2709,
@@ -2424,7 +1349,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2710,
@@ -2449,7 +1374,7 @@
    "notes": "Added Dec 15 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-15T08:30:43-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 1428,
@@ -2474,7 +1399,7 @@
    "notes": "New World Symphony",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 1429,
@@ -2499,7 +1424,7 @@
    "notes": "New World Symphony WALLCAST; end time not listed",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2355,
@@ -2524,7 +1449,7 @@
    "notes": "keyword=comedy; 7.2 mi",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2574,
@@ -2549,7 +1474,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2638,
@@ -2574,7 +1499,7 @@
    "notes": "Amateur talent show; ticket sales donated to homeless outreach",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2356,
@@ -2599,7 +1524,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2357,
@@ -2624,7 +1549,7 @@
    "notes": "keyword=comedy; 7.7 mi",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2447,
@@ -2649,7 +1574,7 @@
    "notes": "Listed start time; doors may be earlier.",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2575,
@@ -2674,7 +1599,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:41:04-05:00"
+   "last_verified": "2026-12-19T08:01:31-05:00"
   },
   {
    "id": 2711,
@@ -3097,7 +2022,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -3197,7 +2122,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -3672,7 +2597,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -3897,7 +2822,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -3922,7 +2847,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -3972,7 +2897,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -3997,7 +2922,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4022,7 +2947,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4147,7 +3072,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4197,7 +3122,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4372,7 +3297,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4447,7 +3372,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4572,7 +3497,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4597,7 +3522,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4672,7 +3597,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4722,7 +3647,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -4772,7 +3697,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -6122,7 +5047,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -6222,7 +5147,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -6747,7 +5672,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -6797,7 +5722,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -6972,7 +5897,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7072,7 +5997,7 @@
    "free": true,
    "category": "networking",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7097,7 +6022,7 @@
    "free": true,
    "category": "networking",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7122,7 +6047,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7147,7 +6072,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7172,7 +6097,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7197,7 +6122,7 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7222,7 +6147,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7247,7 +6172,7 @@
    "free": false,
    "category": "creative",
    "notes": "Listed start time; doors may be earlier. Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
@@ -7272,7 +6197,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-17T08:23:15-05:00"
   },
