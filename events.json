@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:57:38-05:00",
+ "updated": "2026-12-26T08:03:21-05:00",
  "events": [
   {
    "id": 2509,
@@ -9,10 +9,10 @@
    "end": "2026-12-27T18:00:00-05:00",
    "end_effective": null,
    "end_known": false,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "time": "Dec 25–27 (hours not listed)",
    "multiday": true,
-   "sort_start": "2026-12-25T00:00:00-05:00",
+   "sort_start": "2026-12-26T00:00:00-05:00",
    "day_end": null,
    "dates": "Dec 25–27",
    "venue": "Vizcaya Village Farmers Market",
@@ -21,235 +21,10 @@
    "cost": "Free (RSVP)",
    "free": true,
    "category": "community",
-   "notes": "Multi-day; Eventbrite lists Fri Dec 25–Sun Dec 27 • 9 AM–6 PM (daily hours not broken out)",
+   "notes": "Dec 26 recheck: visible ticket area says Sales ended. Event still listed Dec 25-27.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2721,
-   "name": "Viernes Culturales/ Cultural Fridays Walking Tour with Dr. Paul George",
-   "url": "https://www.eventbrite.com/e/viernes-culturales-cultural-fridays-walking-tour-with-dr-paul-george-tickets-2002065580044",
-   "start": "2026-12-25T12:00:00-05:00",
-   "end": "2026-12-25T21:00:00-05:00",
-   "end_effective": "2026-12-25T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "12:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T12:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Domino Park",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "outdoor",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2776,
-   "name": "Zumba/Dance Aerobics in Altos Del Mar Park - ALWAYS FREE TO ALL!",
-   "url": "https://www.meetup.com/miamibeachfitcamp/events/317718293/",
-   "start": "2026-12-25T18:30:00-05:00",
-   "end": "2026-12-25T19:30:00-05:00",
-   "end_effective": "2026-12-25T19:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "6:30–7:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T18:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Altos Del Mar Park",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "Free (no fee listed)",
-   "free": true,
-   "category": "dance",
-   "notes": "Added Dec 21 Monday full discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2777,
-   "name": "FRIDAY NIGHT KIRTAN",
-   "url": "https://www.eventbrite.com/e/friday-night-kirtan-tickets-1979808162509",
-   "start": "2026-12-25T18:30:00-05:00",
-   "end": "2026-12-25T21:30:00-05:00",
-   "end_effective": "2026-12-25T21:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "6:30–9:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T18:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Sacred Vedic Arts | Museum & Cultural Center",
-   "neighborhood": "Buena Vista",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "community",
-   "notes": "Sacred Vedic Arts weekly kirtan; next available session Dec 25 6:30 PM",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2609,
-   "name": "Hialeah Social Club Monthly | Foodies + New Friends",
-   "url": "https://www.eventbrite.com/e/hialeah-social-club-monthly-foodies-new-friends-tickets-1992582225074",
-   "start": "2026-12-25T19:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "end_effective": "2026-12-25T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Restaurant of the Month",
-   "neighborhood": "Hialeah",
-   "address": null,
-   "cost": "$13.01–$1111.51",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2610,
-   "name": "Miami Beach Social Club | Foodies + New Friends",
-   "url": "https://www.eventbrite.com/e/miami-beach-social-club-foodies-new-friends-tickets-1994633606812",
-   "start": "2026-12-25T19:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "end_effective": "2026-12-25T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Restaurant of the Month",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "$24.80",
-   "free": false,
-   "category": "social",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2778,
-   "name": "Master Salsa and Bachata at MDC",
-   "url": "https://www.eventbrite.com/e/master-salsa-and-bachata-at-mdc-tickets-1996304996985",
-   "start": "2026-12-25T19:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "end_effective": "2026-12-25T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Miami Dance Center",
-   "neighborhood": "North Miami Beach",
-   "address": null,
-   "cost": "$24.80–$70.48",
-   "free": false,
-   "category": "dance",
-   "notes": "Added Dec 21 Monday full discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2538,
-   "name": "The Bachata Overdose Social‼️FRIDAY DECEMBER 25🎄CHRISTMAS PARTY🎅🏼2 ROOMS‼️",
-   "url": "https://www.meetup.com/bachata-classes-and-socials-in-miami/events/313072046/",
-   "start": "2026-12-25T21:00:00-05:00",
-   "end": "2026-12-26T02:00:00-05:00",
-   "end_effective": "2026-12-26T02:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "9:00 PM–2:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-25T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "VK Dance ARENA",
-   "neighborhood": "Hallandale",
-   "address": null,
-   "cost": "Free (no fee listed)",
-   "free": true,
-   "category": "dance",
-   "notes": null,
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2779,
-   "name": "Copy of Copy of Copy of Thank You Miami's Friday Comedy Night",
-   "url": "https://www.eventbrite.com/e/copy-of-copy-of-copy-of-thank-you-miamis-friday-comedy-night-tickets-2006099329096",
-   "start": "2026-12-25T21:00:00-05:00",
-   "end": "2026-12-26T00:00:00-05:00",
-   "end_effective": "2026-12-26T00:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "9:00 PM–12:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-25T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Thank You Miami Cocina & Beer House",
-   "neighborhood": "Little Havana",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "creative",
-   "notes": "Added Dec 21 Monday full discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
-  },
-  {
-   "id": 2780,
-   "name": "Comedy Inn (Fri. 9:30pm)",
-   "url": "https://www.eventbrite.com/e/comedy-inn-fri-930pm-tickets-1996344477071",
-   "start": "2026-12-25T21:30:00-05:00",
-   "end": "2026-12-25T23:00:00-05:00",
-   "end_effective": "2026-12-25T23:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-25",
-   "time": "9:30–11:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-25T21:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "The Comedy Inn",
-   "neighborhood": "Palmetto Bay",
-   "address": null,
-   "cost": "$49.87",
-   "free": false,
-   "category": "creative",
-   "notes": "Added Dec 21 Monday full discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-25T07:57:36-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2480,
@@ -274,7 +49,7 @@
    "notes": "group=the-board-walks-pinecrest-miami",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-09T08:23:26-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2868,
@@ -296,10 +71,10 @@
    "cost": "Free (RSVP)",
    "free": true,
    "category": "outdoor",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-24T08:13:06-05:00"
+   "notes": "Dec 26 recheck: visible ticket area says Sales ended.",
+   "is_new": false,
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2946,
@@ -322,9 +97,9 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-24T08:13:06-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2397,
@@ -371,10 +146,10 @@
    "cost": "$135.23",
    "free": false,
    "category": "creative",
-   "notes": "ages 14+",
+   "notes": "Dec 26 recheck: visible ticket area says Sold out.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-21T08:28:53-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2587,
@@ -399,7 +174,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-13T08:22:20-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2399,
@@ -421,10 +196,10 @@
    "cost": "See event page",
    "free": false,
    "category": "networking",
-   "notes": "keyword=language exchange; 3.9 mi",
+   "notes": "Dec 26 recheck: visible ticket area says Sales ended.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-07T08:12:12-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2646,
@@ -449,7 +224,7 @@
    "notes": "Cafe not named (listed as \"Cafe of the Month\", North Miami Ave)",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2781,
@@ -474,57 +249,7 @@
    "notes": "Added Dec 21 Monday full discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-21T08:28:53-05:00"
-  },
-  {
-   "id": 2400,
-   "name": "Chess Club",
-   "url": "https://mdpls.org/event/15438246",
-   "start": "2026-12-26T14:00:00-05:00",
-   "end": "2026-12-26T15:00:00-05:00",
-   "end_effective": "2026-12-26T15:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-26",
-   "time": "2:00–3:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-26T14:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "International Mall Branch",
-   "neighborhood": "International Mall",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "chess",
-   "notes": "Miami-Dade Public Library event; listed time: 2:00pm - 3:00pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-07T08:12:12-05:00"
-  },
-  {
-   "id": 2401,
-   "name": "Chess Club",
-   "url": "https://mdpls.org/event/17056250",
-   "start": "2026-12-26T14:00:00-05:00",
-   "end": "2026-12-26T17:00:00-05:00",
-   "end_effective": "2026-12-26T17:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-26",
-   "time": "2:00–5:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-26T14:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Frederica S. Wilson Regional (Formerly North Dade Regional)",
-   "neighborhood": "Frederica S. Wilson",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "chess",
-   "notes": "Miami-Dade Public Library event; listed time: 2:00pm - 5:00pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-07T08:12:12-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2647,
@@ -546,10 +271,10 @@
    "cost": "$135.23",
    "free": false,
    "category": "creative",
-   "notes": "jewelry wireworking workshop",
+   "notes": "Dec 26 recheck: visible ticket area says Sold out.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2782,
@@ -574,32 +299,7 @@
    "notes": "Added Dec 21 Monday full discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-21T08:28:53-05:00"
-  },
-  {
-   "id": 2783,
-   "name": "Photo Walk",
-   "url": "https://mdpls.org/event/17582126",
-   "start": "2026-12-26T15:30:00-05:00",
-   "end": "2026-12-26T17:00:00-05:00",
-   "end_effective": "2026-12-26T17:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-26",
-   "time": "3:30–5:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-26T15:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Lemon City Branch",
-   "neighborhood": "Lemon City",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "photowalk",
-   "notes": "Miami-Dade Public Library event; ages 14+",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-21T08:28:53-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2784,
@@ -624,11 +324,11 @@
    "notes": "Added Dec 21 Monday full discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-21T08:28:53-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2403,
-   "name": "Relish |Saturday Night Ages 25-39 |Miami’s Elevated Speed Dating Experience",
+   "name": "Miami Speed Dating | Saturday Ages 25–39 | Relish",
    "url": "https://www.eventbrite.com/e/relish-saturday-night-ages-25-39-miamis-elevated-speed-dating-experience-tickets-2005165719645",
    "start": "2026-12-26T17:00:00-05:00",
    "end": "2026-12-26T19:00:00-05:00",
@@ -646,10 +346,10 @@
    "cost": "See event page",
    "free": false,
    "category": "singles",
-   "notes": "keyword=speed dating; 0.1 mi",
+   "notes": "Dec 26 recheck: official name is now Miami Speed Dating | Saturday Ages 25–39 | Relish; visible ticket area says Sales ended.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-07T08:12:12-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:16-05:00"
   },
   {
    "id": 2539,
@@ -671,10 +371,10 @@
    "cost": "$38.76–$42.19",
    "free": false,
    "category": "singles",
-   "notes": "speed dating, ages 25–39; MyCheekyDate",
+   "notes": "Dec 26 recheck: visible ticket area says Sales ended.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-11T08:37:38-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2865,
@@ -699,7 +399,7 @@
    "notes": "Eventbrite ticket data shows sold out – check. Added Dec 21 Monday full discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": true,
-   "last_verified": "2026-12-21T08:49:55-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2404,
@@ -724,7 +424,7 @@
    "notes": "keyword=improv; 12.5 mi",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-07T08:12:12-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2436,
@@ -749,7 +449,7 @@
    "notes": "Listed start time; doors may be earlier.",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-08T08:31:44-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2611,
@@ -774,7 +474,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-13T08:22:20-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2612,
@@ -799,7 +499,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-13T08:22:20-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2613,
@@ -824,7 +524,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-13T08:22:20-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2437,
@@ -849,7 +549,7 @@
    "notes": "Eventbrite ticket area shows Sold out; check page.",
    "is_new": false,
    "maybe_sold_out": true,
-   "last_verified": "2026-12-08T08:31:44-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2576,
@@ -874,7 +574,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-13T08:22:20-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2645,
@@ -899,7 +599,7 @@
    "notes": "Improv comedy; doors 8:30 PM",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-14T08:40:34-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2481,
@@ -921,10 +621,10 @@
    "cost": "See event page",
    "free": false,
    "category": "creative",
-   "notes": "Listed start time; doors may be earlier.",
+   "notes": "Dec 26 recheck: Miami Improv page says this show has Sold Out.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-09T08:23:26-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2785,
@@ -949,7 +649,7 @@
    "notes": "Added Dec 21 Monday full discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-21T08:28:53-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2566,
@@ -971,10 +671,10 @@
    "cost": "$49.87",
    "free": false,
    "category": "creative",
-   "notes": "Eventbrite ticket area shows 'Ticket sales have ended' (Dec 12 discovery).",
+   "notes": "Dec 26 recheck: visible ticket area says Sold out (was sales_ended).",
    "is_new": false,
    "maybe_sold_out": true,
-   "last_verified": "2026-12-12T08:19:57-05:00"
+   "last_verified": "2026-12-26T08:03:13-05:00"
   },
   {
    "id": 2722,
@@ -1122,7 +822,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1647,7 +1347,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1697,7 +1397,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1747,7 +1447,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1772,7 +1472,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1797,7 +1497,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1922,7 +1622,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1972,7 +1672,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -1997,7 +1697,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2022,7 +1722,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2047,7 +1747,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2072,7 +1772,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2122,7 +1822,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2347,7 +2047,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2422,7 +2122,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2447,7 +2147,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2472,7 +2172,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2522,7 +2222,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2547,7 +2247,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2647,7 +2347,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2747,7 +2447,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -2822,7 +2522,7 @@
    "free": true,
    "category": "outdoor",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -3447,7 +3147,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -3472,7 +3172,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -3722,7 +3422,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -3747,7 +3447,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -3872,7 +3572,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -3897,7 +3597,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4197,7 +3897,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4322,7 +4022,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4347,7 +4047,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4572,7 +4272,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4647,7 +4347,7 @@
    "free": true,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4747,7 +4447,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4872,7 +4572,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4897,7 +4597,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4922,7 +4622,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4972,7 +4672,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -4997,7 +4697,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5072,7 +4772,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5222,7 +4922,7 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5247,7 +4947,7 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5297,7 +4997,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5347,7 +5047,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5447,7 +5147,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5472,7 +5172,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5747,7 +5447,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5797,7 +5497,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5847,7 +5547,7 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5972,7 +5672,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -5997,7 +5697,7 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6022,7 +5722,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6047,7 +5747,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6072,7 +5772,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6097,7 +5797,7 @@
    "free": true,
    "category": "photowalk",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6122,7 +5822,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6147,7 +5847,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6172,7 +5872,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6197,7 +5897,7 @@
    "free": true,
    "category": "books",
    "notes": "Added Dec 24 light discovery; verified on event page; end time not listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6222,7 +5922,7 @@
    "free": true,
    "category": "accountability",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6247,7 +5947,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6272,7 +5972,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6297,7 +5997,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6322,7 +6022,7 @@
    "free": false,
    "category": "social",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6347,7 +6047,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; Miami Improv page visibly says this show has Sold Out",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": true,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6372,7 +6072,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6397,7 +6097,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6422,7 +6122,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6447,7 +6147,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6472,7 +6172,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6497,7 +6197,7 @@
    "free": true,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6522,7 +6222,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6547,7 +6247,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6572,7 +6272,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6597,7 +6297,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6622,7 +6322,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6647,7 +6347,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6672,7 +6372,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6697,7 +6397,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6722,7 +6422,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
@@ -6747,7 +6447,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-24T08:13:06-05:00"
   },
