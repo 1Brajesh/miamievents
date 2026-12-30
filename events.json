@@ -1,406 +1,6 @@
 {
- "updated": "2026-12-29T07:58:18-05:00",
+ "updated": "2026-12-30T08:03:35-05:00",
  "events": [
-  {
-   "id": 2454,
-   "name": "Drop-in Game Time: Chess and More!",
-   "url": "https://mdpls.org/event/16383587",
-   "start": "2026-12-29T09:30:00-05:00",
-   "end": "2026-12-29T20:00:00-05:00",
-   "end_effective": "2026-12-29T20:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "9:30 AM–8:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T09:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "West Kendall Regional",
-   "neighborhood": "West Kendall",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "chess",
-   "notes": "Miami-Dade Public Library event; listed time: 9:30am - 8:00pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2455,
-   "name": "English Conversation Circle",
-   "url": "https://mdpls.org/event/15664266",
-   "start": "2026-12-29T10:00:00-05:00",
-   "end": "2026-12-29T12:30:00-05:00",
-   "end_effective": "2026-12-29T12:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "10:00 AM–12:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T10:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Main Library",
-   "neighborhood": "Main",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "language",
-   "notes": "Miami-Dade Public Library event; listed time: 10:00am - 12:30pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2456,
-   "name": "English Conversation Circle",
-   "url": "https://mdpls.org/event/17206472",
-   "start": "2026-12-29T11:00:00-05:00",
-   "end": "2026-12-29T12:00:00-05:00",
-   "end_effective": "2026-12-29T12:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "11:00 AM–12:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T11:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Country Walk Branch",
-   "neighborhood": "Country Walk",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "language",
-   "notes": "Miami-Dade Public Library event; listed time: 11:00am - 12:00pm",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2668,
-   "name": "Chess Club",
-   "url": "https://mdpls.org/event/18101071",
-   "start": "2026-12-29T16:30:00-05:00",
-   "end": "2026-12-29T18:00:00-05:00",
-   "end_effective": "2026-12-29T18:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "4:30–6:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T16:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Virrick Park Branch",
-   "neighborhood": "Virrick Park",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "chess",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2875,
-   "name": "Board Game Night at Miami Ironside",
-   "url": "https://www.eventbrite.com/e/board-game-night-at-miami-ironside-tickets-1992445631519",
-   "start": "2026-12-29T18:00:00-05:00",
-   "end": "2026-12-29T23:00:00-05:00",
-   "end_effective": "2026-12-29T23:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "6:00–11:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T18:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Ironside Cafe Bistro",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2484,
-   "name": "Game Night @ Duffy's in Kendall!",
-   "url": "https://www.meetup.com/miami-dade-social-club/events/316545086/",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "end_effective": "2026-12-29T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Duffy's Sports Grill",
-   "neighborhood": "Kendall",
-   "address": null,
-   "cost": "See event page",
-   "free": false,
-   "category": "social",
-   "notes": "group=miami-dade-social-club",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2876,
-   "name": "Play Mask Off Game at Miami Ironside Game Night",
-   "url": "https://www.eventbrite.com/e/play-mask-off-game-at-miami-ironside-game-night-tickets-1999881287767",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "end_effective": "2026-12-29T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Ironside Cafe Bistro",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2877,
-   "name": "Salsa & Bachata Group Classes — Dance Flow Pinecrest",
-   "url": "https://www.eventbrite.com/e/salsa-bachata-group-classes-dance-flow-pinecrest-tickets-2007796115229",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "end_effective": "2026-12-29T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Dance Flow Pinecrest",
-   "neighborhood": "Pinecrest",
-   "address": null,
-   "cost": "$30.52",
-   "free": false,
-   "category": "dance",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2878,
-   "name": "Tipsy Taco Tuesdays – Game Night Edition at Amor Miami",
-   "url": "https://www.eventbrite.com/e/tipsy-taco-tuesdays-game-night-edition-at-amor-miami-tickets-2005521386454",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-30T03:00:00-05:00",
-   "end_effective": "2026-12-30T03:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "7:00 PM–3:00 AM",
-   "multiday": false,
-   "sort_start": "2026-12-29T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Amor Miami",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2879,
-   "name": "Trivia Tuesday @ Batch Gastropub Miami | Your Brickell Trivia Night!",
-   "url": "https://www.eventbrite.com/e/trivia-tuesday-batch-gastropub-miami-your-brickell-trivia-night-tickets-784195448697",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-29T21:00:00-05:00",
-   "end_effective": "2026-12-29T21:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "7:00–9:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Batch Gastropub: Miami",
-   "neighborhood": "Brickell",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2959,
-   "name": "Salsa Classes - Miami Lakes",
-   "url": "https://www.eventbrite.com/e/salsa-classes-miami-lakes-tickets-2002753799527",
-   "start": "2026-12-29T19:30:00-05:00",
-   "end": "2026-12-29T20:30:00-05:00",
-   "end_effective": "2026-12-29T20:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "7:30–8:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T19:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "14018 NW 82nd Ave",
-   "neighborhood": "Hialeah",
-   "address": null,
-   "cost": "$30",
-   "free": false,
-   "category": "dance",
-   "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2880,
-   "name": "Tacos Tequila Trivia @ Mickey Burkes Miami Beach",
-   "url": "https://www.eventbrite.com/e/tacos-tequila-trivia-mickey-burkes-miami-beach-tickets-948985610507",
-   "start": "2026-12-29T20:00:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "end_effective": "2026-12-29T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "8:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T20:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Mickey Burkes",
-   "neighborhood": "Miami Beach",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "social",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2792,
-   "name": "Tuesday Improv Comedy Show",
-   "url": "https://www.villaintheater.com/all-shows/tues122926",
-   "start": "2026-12-29T20:30:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "end_effective": "2026-12-29T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "8:30–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T20:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Villain Theater",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (grad shows $10)",
-   "free": true,
-   "category": "creative",
-   "notes": "Free unless there is a graduation show ($10)",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2881,
-   "name": "Comedy Night at DOMS",
-   "url": "https://www.eventbrite.com/e/comedy-night-at-doms-tickets-1993483814753",
-   "start": "2026-12-29T20:30:00-05:00",
-   "end": "2026-12-29T23:00:00-05:00",
-   "end_effective": "2026-12-29T23:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "8:30–11:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T20:30:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "DOM'S",
-   "neighborhood": "Brickell",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "creative",
-   "notes": "Added Dec 24 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2749,
-   "name": "Comedy Night at Churchill's Pub",
-   "url": "https://www.eventbrite.com/e/comedy-night-at-churchills-pub-tickets-2006137979701",
-   "start": "2026-12-29T21:00:00-05:00",
-   "end": "2026-12-29T23:00:00-05:00",
-   "end_effective": "2026-12-29T23:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "9:00–11:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T21:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Churchill's Pub",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free (RSVP)",
-   "free": true,
-   "category": "creative",
-   "notes": "Added Dec 17 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
-  {
-   "id": 2793,
-   "name": "Stand-Up Comedy Open Mic",
-   "url": "https://www.villaintheater.com/all-shows/openmic122926",
-   "start": "2026-12-29T22:00:00-05:00",
-   "end": "2026-12-29T23:30:00-05:00",
-   "end_effective": "2026-12-29T23:30:00-05:00",
-   "end_known": true,
-   "date": "2026-12-29",
-   "time": "10:00–11:30 PM",
-   "multiday": false,
-   "sort_start": "2026-12-29T22:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Villain Theater",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free",
-   "free": true,
-   "category": "creative",
-   "notes": "Free open mic per Villain Theater page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-29T07:58:07-05:00"
-  },
   {
    "id": 2510,
    "name": "Drop-in Game Time: Chess and More!",
@@ -424,7 +24,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 9:30am - 8:00pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2511,
@@ -449,7 +49,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 9:30am - 7:30pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2750,
@@ -474,7 +74,7 @@
    "notes": "Added Dec 17 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2794,
@@ -499,7 +99,7 @@
    "notes": "Miami-Dade Public Library event; ages 19+",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2512,
@@ -524,7 +124,7 @@
    "notes": "Miami-Dade Public Library event; listed time: 4:30pm - 5:30pm",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2795,
@@ -546,7 +146,7 @@
    "cost": "Free (RSVP)",
    "free": true,
    "category": "outdoor",
-   "notes": "Free Pilates class per The Underline event page | Dec 28 reverify: event page returned HTTP 404 three times and The Underline calendar does not list a Dec 30 UPilates. Left scheduled; unverified.",
+   "notes": "Free Pilates class per The Underline event page | Dec 28 reverify: event page returned HTTP 404 three times and The Underline calendar does not list a Dec 30 UPilates. Left scheduled; unverified. | Dec 30 recheck: event page still HTTP 404; Underline events calendar lists UPilates | Urban Gym on Jan 6, 2027 and does not list Dec 30. Left scheduled; unverified.",
    "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-21T08:28:53-05:00"
@@ -574,7 +174,7 @@
    "notes": "Added Dec 24 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2958,
@@ -597,9 +197,9 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; organizer The Yoga Experience Co.",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:24:05-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2513,
@@ -624,32 +224,7 @@
    "notes": null,
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
-  },
-  {
-   "id": 2669,
-   "name": "Miami Singles Meet Cute Speed Date - Millennials and Gen Z",
-   "url": "https://www.eventbrite.com/e/miami-singles-meet-cute-speed-date-millennials-and-gen-z-tickets-2006822859194",
-   "start": "2026-12-30T19:00:00-05:00",
-   "end": "2026-12-30T22:00:00-05:00",
-   "end_effective": "2026-12-30T22:00:00-05:00",
-   "end_known": true,
-   "date": "2026-12-30",
-   "time": "7:00–10:00 PM",
-   "multiday": false,
-   "sort_start": "2026-12-30T19:00:00-05:00",
-   "day_end": null,
-   "dates": null,
-   "venue": "Upside",
-   "neighborhood": "Miami",
-   "address": null,
-   "cost": "Free–$59.03",
-   "free": true,
-   "category": "singles",
-   "notes": "Added Dec 15 light discovery; verified on event page",
-   "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2883,
@@ -674,7 +249,7 @@
    "notes": "Added Dec 24 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2884,
@@ -699,7 +274,7 @@
    "notes": "Added Dec 24 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2885,
@@ -724,7 +299,7 @@
    "notes": "Added Dec 24 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2544,
@@ -749,7 +324,7 @@
    "notes": "Listed start time; doors may be earlier. | Dec 28 reverify: Miami Improv page returned HTTP 503 / connection failure. Left scheduled; unverified.",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-11T08:37:38-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2886,
@@ -771,10 +346,10 @@
    "cost": "Free (RSVP)",
    "free": true,
    "category": "creative",
-   "notes": "Added Dec 24 light discovery; verified on event page",
+   "notes": "Added Dec 24 light discovery; verified on event page | Dec 30 recheck: visible ticket area says Sold out.",
    "is_new": false,
-   "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-30T08:03:31-05:00"
   },
   {
    "id": 2887,
@@ -799,7 +374,7 @@
    "notes": "Added Dec 24 light discovery; verified on event page",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2957,
@@ -822,9 +397,9 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:24:05-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2514,
@@ -849,7 +424,7 @@
    "notes": "Tango classes and milonga",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2515,
@@ -874,7 +449,7 @@
    "notes": "Free event (per Meetup description)",
    "is_new": false,
    "maybe_sold_out": false,
-   "last_verified": "2026-12-28T08:22:12-05:00"
+   "last_verified": "2026-12-30T08:03:22-05:00"
   },
   {
    "id": 2545,
@@ -972,7 +547,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; page says first class is $30",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -997,7 +572,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1097,7 +672,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; page says first class is $35",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1247,7 +822,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1297,7 +872,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1322,7 +897,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1447,7 +1022,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; official listed name",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1547,7 +1122,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1572,7 +1147,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1622,7 +1197,7 @@
    "free": true,
    "category": "creative",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1647,7 +1222,7 @@
    "free": true,
    "category": "dance",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1672,7 +1247,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1697,7 +1272,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1747,7 +1322,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1822,7 +1397,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1847,7 +1422,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1897,7 +1472,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -1947,7 +1522,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; end time not listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -1997,7 +1572,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2047,7 +1622,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2472,7 +2047,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2497,7 +2072,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2547,7 +2122,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2797,7 +2372,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; multi-week class, first start and last end as listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -2922,7 +2497,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2947,7 +2522,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -2972,7 +2547,7 @@
    "free": true,
    "category": "creative",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -3272,7 +2847,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -3747,7 +3322,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -3847,7 +3422,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -3947,7 +3522,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4097,7 +3672,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; end time not listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4272,7 +3847,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4347,7 +3922,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4497,7 +4072,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4522,7 +4097,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4772,7 +4347,7 @@
    "free": false,
    "category": "social",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4797,7 +4372,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4897,7 +4472,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; end time not listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -4947,7 +4522,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5097,7 +4672,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5272,7 +4847,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5322,7 +4897,7 @@
    "free": true,
    "category": "dance",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5372,7 +4947,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; 45–60 min guided tour",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5522,7 +5097,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5672,7 +5247,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; multi-week class; listed end date 2027-02-08 has no end time",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -5697,7 +5272,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; public ticketed performance",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5722,7 +5297,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5747,7 +5322,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5822,7 +5397,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -5872,7 +5447,7 @@
    "free": true,
    "category": "volunteering",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -5922,7 +5497,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; public ticketed performance",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6022,7 +5597,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6097,7 +5672,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; 45–60 min guided tour",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6172,7 +5747,7 @@
    "free": true,
    "category": "dance",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6347,7 +5922,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -6372,7 +5947,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6447,7 +6022,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; public ticketed performance",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6497,7 +6072,7 @@
    "free": false,
    "category": "toastmasters",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6522,7 +6097,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6547,7 +6122,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6572,7 +6147,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6597,7 +6172,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6622,7 +6197,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6647,7 +6222,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6672,7 +6247,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6697,7 +6272,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6722,7 +6297,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -6747,7 +6322,7 @@
    "free": true,
    "category": "volunteering",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6772,7 +6347,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6797,7 +6372,7 @@
    "free": true,
    "category": "networking",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6822,7 +6397,7 @@
    "free": false,
    "category": "networking",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -6847,7 +6422,7 @@
    "free": true,
    "category": "photowalk",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; also listed on Meetup https://www.meetup.com/photowalk305/events/317912844/",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6872,7 +6447,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6897,7 +6472,7 @@
    "free": true,
    "category": "toastmasters",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6922,7 +6497,7 @@
    "free": true,
    "category": "social",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6947,7 +6522,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -6972,7 +6547,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7022,7 +6597,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7047,7 +6622,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7072,7 +6647,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7097,7 +6672,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7122,7 +6697,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7147,7 +6722,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7172,7 +6747,7 @@
    "free": true,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7197,7 +6772,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7222,7 +6797,7 @@
    "free": true,
    "category": "community",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7247,7 +6822,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7272,7 +6847,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7297,7 +6872,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; duplicate Meetup listing 317971886 not added separately",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7322,7 +6897,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7347,7 +6922,7 @@
    "free": false,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7372,7 +6947,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; end time not listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7397,7 +6972,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7422,7 +6997,7 @@
    "free": false,
    "category": "talks",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7447,7 +7022,7 @@
    "free": true,
    "category": "chess",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7472,7 +7047,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; public festival stage",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7497,7 +7072,7 @@
    "free": true,
    "category": "books",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7522,7 +7097,7 @@
    "free": true,
    "category": "language",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7547,7 +7122,7 @@
    "free": true,
    "category": "chess",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -7572,7 +7147,7 @@
    "free": true,
    "category": "books",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7597,7 +7172,7 @@
    "free": true,
    "category": "books",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7622,7 +7197,7 @@
    "free": true,
    "category": "books",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7647,7 +7222,7 @@
    "free": true,
    "category": "books",
    "notes": "Miami-Dade Public Library event; Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7672,7 +7247,7 @@
    "free": true,
    "category": "language",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7697,7 +7272,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7722,7 +7297,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7747,7 +7322,7 @@
    "free": false,
    "category": "singles",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7772,7 +7347,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7797,7 +7372,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; visible ticket area says Sold out",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": true,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7822,7 +7397,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7847,7 +7422,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7872,7 +7447,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; end time not listed",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7897,7 +7472,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page; price from Eventbrite ticket listing for the same show",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7922,7 +7497,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7947,7 +7522,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -7972,7 +7547,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -7997,7 +7572,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -8022,7 +7597,7 @@
    "free": false,
    "category": "university",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:26:52-05:00"
   },
@@ -8047,7 +7622,7 @@
    "free": true,
    "category": "dance",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -8072,7 +7647,7 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -8097,7 +7672,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -8122,7 +7697,7 @@
    "free": true,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
   },
@@ -8147,9 +7722,34 @@
    "free": false,
    "category": "creative",
    "notes": "Added Dec 28 Monday full discovery; verified on event page",
-   "is_new": true,
+   "is_new": false,
    "maybe_sold_out": false,
    "last_verified": "2026-12-28T08:24:05-05:00"
+  },
+  {
+   "id": 2669,
+   "name": "Miami Singles Meet Cute Speed Date - Millennials and Gen Z",
+   "url": "https://www.eventbrite.com/e/miami-singles-meet-cute-speed-date-millennials-and-gen-z-tickets-2006822859194",
+   "start": "2027-01-20T19:00:00-05:00",
+   "end": "2027-01-20T22:00:00-05:00",
+   "end_effective": "2027-01-20T22:00:00-05:00",
+   "end_known": true,
+   "date": "2027-01-20",
+   "time": "7:00–10:00 PM",
+   "multiday": false,
+   "sort_start": "2027-01-20T19:00:00-05:00",
+   "day_end": null,
+   "dates": null,
+   "venue": "Upside",
+   "neighborhood": "Miami",
+   "address": null,
+   "cost": "Free–$59.03",
+   "free": true,
+   "category": "singles",
+   "notes": "Added Dec 15 light discovery; verified on event page | Dec 30 recheck: same Eventbrite listing now shows Wednesday, January 20, 2027, 7 PM–10 PM (no longer December 30). Visible page text says Sales ended.",
+   "is_new": false,
+   "maybe_sold_out": true,
+   "last_verified": "2026-12-30T08:03:31-05:00"
   },
   {
    "id": 2335,
